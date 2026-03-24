@@ -1,0 +1,22 @@
+<html>
+<head>
+    <title>Delete Product</title>
+</head>
+<body>
+<h2>Delete Product</h2>
+
+<p><strong>Warning:</strong> This action cannot be undone. The product will be permanently deleted from the database.</p>
+
+<form action="delete_product.php" method="post">
+    <p>
+        Enter Product ID: <input type="text" name="product_id" placeholder="e.g., 10001" required><br><br>
+        <input type="submit" name="Delete" value="Delete Product">
+    </p>
+</form>
+
+<p><strong>Note:</strong> You need to know the exact Product ID to delete a product.</p>
+
+
+<p><a href="display_products.php">View All Products</a></p>
+</body>
+</html>

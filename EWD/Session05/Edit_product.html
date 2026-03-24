@@ -1,0 +1,26 @@
+<html>
+<head>
+    <title>Update Existing Product</title>
+</head>
+<body>
+
+<h2>Update Existing Product</h2>
+
+<form action="update_product.php" method="post">
+    <p>
+        Target Product ID: <input type="text" name="product_id" placeholder="e.g., PRD-1001" required><br><br>
+        
+        New Product Name: <input type="text" name="product_name" placeholder="e.g., Notebook" required><br><br>
+        New Unit Price: <input type="number" name="unit_price" step="0.01" min="0" placeholder="e.g., 15.50" required><br><br>
+        New Quantity: <input type="number" name="qty" min="0" placeholder="e.g., 25" required><br><br>
+        
+        <input type="submit" name="submit" value="Update Product">
+    </p>
+</form>
+
+<p><strong>Note:</strong> Please enter the exact Product ID of the item you want to update. All fields are required.</p>
+
+<p><a href="display_products.php">View All Products</a></p>
+
+</body>
+</html>

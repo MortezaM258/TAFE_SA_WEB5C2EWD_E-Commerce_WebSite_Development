@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Feedback Form</title>
+    </head>
+    <body>
+        <!-- validate_form.php is the file that will process the form data when the user submits the form.
+         if "validate_form.php" was to other folder must write it like "../folder/validate_form.php" -->
+        <form method="POST" action="validate_form.php">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" size="30" required>
+            <br><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" value="yourname@some.com" required>
+            <br><br>
+
+            <input type="submit" name="submit" value="Submit">
+            <input type="reset" name="reset" value="Reset">
+        </form>
+    </body>
+</html>
