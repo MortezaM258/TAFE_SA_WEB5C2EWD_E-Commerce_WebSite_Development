@@ -1,8 +1,7 @@
 <?php
-/**
- * Database connection script
- * Standards: ITWorks (lowerCamelCase variables)
- */
+
+ // Database connection script
+ 
 
 $serverName = "localhost";
 $userName = "root"; 
@@ -17,6 +16,4 @@ if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
 
-// To test, you can uncomment the line below:
-// echo "Connected successfully"; 
 ?>

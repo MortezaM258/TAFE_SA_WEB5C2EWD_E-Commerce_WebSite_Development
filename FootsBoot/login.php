@@ -1,5 +1,4 @@
 <?php
-// Start session for user management
 session_start();
 require_once 'db_connect.php';
 

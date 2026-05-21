@@ -1,5 +1,4 @@
 <?php
-// Always start the session at the very top of pages that need it
 session_start();
 ?>
 <!DOCTYPE html>
@@ -20,7 +19,7 @@ session_start();
                 <li><a href="products.php">Products</a></li>
                 
                 <?php if (isset($_SESSION['user_id'])): ?>
-                    <li><a href="cart.php">Cart</a></li>
+                    <li><a href="view_cart.php">Cart</a></li>
                     <li><span style="color: #d35400; font-weight: bold;">Welcome, <?php echo $_SESSION['first_name']; ?>!</span></li>
                     <li><a href="logout.php">Logout</a></li>
                 <?php else: ?>
